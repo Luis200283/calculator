@@ -18,8 +18,9 @@ teclado.addEventListener('click', (event) => {
         contador = 1
     }
     if (contador > 1) {
-        contador = 0
-        operation.textContent = result.textContent + element.textContent
+        contador = 1
+        operation.textContent = operation.textContent.slice(0, -1)
+        operation.textContent = calculate() + element.textContent
     }
     if (element.classList.contains('del')) {
         let sust = operation.textContent.slice(0, -1)
